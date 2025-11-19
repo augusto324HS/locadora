@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Cadastro de Veículo - RápidoCar</title>
+  <style>
+    body {
+      background-color: #000;
+      font-family: Arial, sans-serif;
+      color: #00ff00;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background-color: #111;
+      padding: 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 28px;
+    }
+
+    section {
+      padding: 20px;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 30px;
+      color: #00ff00;
+    }
+
+    .form-container {
+      background-color: #111;
+      padding: 25px;
+      border-radius: 10px;
+      max-width: 500px;
+      margin: auto;
+      box-shadow: 0 0 10px #00ff00;
+    }
+
+    .form-container label {
+      display: block;
+      margin-bottom: 5px;
+      font-weight: bold;
+    }
+
+    .form-container input,
+    .form-container select {
+      width: 100%;
+      padding: 8px;
+      margin-bottom: 15px;
+      border: none;
+      border-radius: 5px;
+      background-color: #222;
+      color: #00ff00;
+    }
+
+    .form-container input[type="submit"] {
+      background-color: #00ff00;
+      color: #000;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    .form-container input[type="submit"]:hover {
+      background-color: #00cc00;
+    }
+
+    footer {
+      background-color: #111;
+      color: #00ff00;
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Cadastro de Veículo - VerdeDrive</h1>
+</header>
+
+<section>
+  <h2>Preencha os dados do veículo</h2>
+  <div class="form-container">
+    <form>
+      <label for="modelo">Modelo:</label>
+      <input type="text" id="modelo" name="modelo" required>
+
+      <label for="marca">Marca:</label>
+      <input type="text" id="marca" name="marca" required>
+
+      <label for="ano">Ano:</label>
+      <input type="number" id="ano" name="ano" required>
+
+      <label for="combustivel">Combustível:</label>
+      <select id="combustivel" name="combustivel" required>
+        <option value="">Selecione</option>
+        <option value="Gasolina">Gasolina</option>
+        <option value="Etanol">Etanol</option>
+        <option value="Diesel">Diesel</option>
+        <option value="Flex">Flex</option>
+        <option value="Elétrico">Elétrico</option>
+      </select>
+
+      <label for="cambio">Câmbio:</label>
+      <select id="cambio" name="cambio" required>
+        <option value="">Selecione</option>
+        <option value="Manual">Manual</option>
+        <option value="Automático">Automático</option>
+      </select>
+
+      <label for="placa">Placa:</label>
+      <input type="text" id="placa" name="placa" required>
+
+      <label for="valor">Valor da diária (R$):</label>
+      <input type="number" id="valor" name="valor" required>
+
+      <input type="submit" value="Cadastrar Veículo">
+    </form>
+  </div>
+</section>
+
+<footer>
+  <p>&copy; 2025 Locadora VerdeDrive - Todos os direitos reservados.</p>
+</footer>
+
+</body>
+</html>

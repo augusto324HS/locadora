@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Painel da Locadora VerdeDrive</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #000;
+      color: #00ff00;
+    }
+
+    header {
+      background-color: #111;
+      padding: 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 32px;
+    }
+
+    nav {
+      background-color: #00ff00;
+      padding: 10px;
+      text-align: center;
+    }
+
+    nav button {
+      background-color: #000;
+      color: #00ff00;
+      border: 2px solid #00ff00;
+      padding: 10px 15px;
+      margin: 5px;
+      border-radius: 5px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    nav button:hover {
+      background-color: #00cc00;
+      color: #000;
+    }
+
+    iframe {
+      width: 100%;
+      height: 600px;
+      border: none;
+      background-color: #111;
+    }
+
+    footer {
+      background-color: #111;
+      color: #00ff00;
+      text-align: center;
+      padding: 15px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Locadora VerdeDrive</h1>
+  <p>Menu central</p>
+</header>
+
+<nav>
+
+  <button onclick="carregar('cadastro-cliente.html')">Cadastro de Cliente</button>
+  <button onclick="carregar('carros.html')">Carros</button>
+  <button onclick="carregar('motos.html')">Motos</button>
+  <button onclick="carregar('caminhonetes.html')">Caminhonetes</button>
+  <button onclick="carregar('caminhoes.html')">Caminhões</button>
+  <button onclick="carregar('cadastro-veiculo.html')">Cadastro de Veículo</button>
+  <button onclick="carregar('contato.html')">Contato</button>
+</nav>
+
+<iframe id="tela" src=""></iframe>
+
+<footer>
+  <p>&copy; 2025 Locadora VerdeDrive - Todos os direitos reservados.</p>
+</footer>
+
+<script>
+  function carregar(pagina) {
+    document.getElementById('tela').src = pagina;
+  }
+</script>
+
+</body>
+</html>

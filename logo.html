@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Logo Locadora de Veículos</title>
+  <style>
+    body {
+      background-color: #000; /* fundo preto */
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      font-family: Arial, sans-serif;
+      color: #00ff00; /* verde vibrante */
+      margin-bottom: 20px;
+    }
+
+    .logo-icon {
+      width: 60px;
+      height: 40px;
+      background-color: #00ff00;
+      border-radius: 10px;
+      position: relative;
+      margin-right: 15px;
+    }
+
+    .logo-icon::before,
+    .logo-icon::after {
+      content: '';
+      position: absolute;
+      bottom: -10px;
+      width: 12px;
+      height: 12px;
+      background-color: #00ff00;
+      border-radius: 50%;
+    }
+
+    .logo-icon::before {
+      left: 5px;
+    }
+
+    .logo-icon::after {
+      right: 5px;
+    }
+
+    .logo-text {
+      font-size: 28px;
+      font-weight: bold;
+    }
+
+    .login-button {
+      padding: 10px 20px;
+      font-size: 16px;
+      font-weight: bold;
+      color: #000;
+      background-color: #06ff06;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    .login-button:hover {
+      background-color: #00bb00;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="logo">
+      <div class="logo-icon"></div>
+      <div class="logo-text">VerdeDrive Locadora</div>
+    </div>
+    
+  <button onclick="carregar('cadastro-cliente.html')">Cadastro de Cliente</button>
+  </div>
+</body>
+</html>
